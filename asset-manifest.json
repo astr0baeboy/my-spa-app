@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/my-spa-app/static/css/main.439a1409.css",
+    "main.js": "/my-spa-app/static/js/main.b164d113.js",
+    "index.html": "/my-spa-app/index.html",
+    "main.439a1409.css.map": "/my-spa-app/static/css/main.439a1409.css.map",
+    "main.b164d113.js.map": "/my-spa-app/static/js/main.b164d113.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.439a1409.css",
+    "static/js/main.b164d113.js"
+  ]
+}
